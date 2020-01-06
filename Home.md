@@ -6,3 +6,6 @@
 
 ## Attribute-Based Encryption
 - https://asecuritysite.com/encryption/abe
+
+## Two-Phase Commit
+- http://dbmsmusings.blogspot.com/2019/01/its-time-to-move-on-from-two-phase.html
