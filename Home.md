@@ -18,3 +18,4 @@
 
 ## Two-Phase Commit
 - http://dbmsmusings.blogspot.com/2019/01/its-time-to-move-on-from-two-phase.html
+- https://blog.acolyer.org/2019/03/29/calvin-fast-distributed-transactions-for-partitioned-database-systems/
