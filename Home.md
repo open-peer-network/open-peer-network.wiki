@@ -1,3 +1,8 @@
+# DottedDB
+- https://haslab.uminho.pt/tome/files/dotteddb_srds.pdf
+- https://github.com/ricardobcl/DottedDB
+
+
 # Libraries
 
 ## CRDT's
