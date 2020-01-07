@@ -1,35 +1,30 @@
-# Community Wiki
-
-Please help gather any relevant knowledge for building OPN.
-
-
-## In-Browser Databases
+# In-Browser Databases
 - https://tour.tidb.io/
 - https://dexie.org/
 
-## DottedDB
+# DottedDB
 - https://haslab.uminho.pt/tome/files/dotteddb_srds.pdf
 - https://github.com/ricardobcl/DottedDB
 
 
-## Libraries
+# Libraries
 
-### CRDT's
+## CRDT's
 - https://github.com/peer-base/js-delta-crdts
 
 
-## Suggested Reading
+# Suggested Reading
 
-### UUID's
+## UUID's
 - RFC: https://www.ietf.org/rfc/rfc4122.txt
 
-### CRDT's
+## CRDT's
 - https://bowenli86.github.io/2016/02/16/distributed%20system/algorithems/Merkle-Tree-and-Anti-Entropy/
 - https://medium.com/@amberovsky/crdt-conflict-free-replicated-data-types-b4bfc8459d26
 
-### Attribute-Based Encryption
+## Attribute-Based Encryption
 - https://asecuritysite.com/encryption/abe
 
-### Two-Phase Commit
+## Two-Phase Commit
 - http://dbmsmusings.blogspot.com/2019/01/its-time-to-move-on-from-two-phase.html
 - https://blog.acolyer.org/2019/03/29/calvin-fast-distributed-transactions-for-partitioned-database-systems/
