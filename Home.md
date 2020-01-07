@@ -1,6 +1,7 @@
-# In-Browser Databases
+# Relevant Databases
 - https://tour.tidb.io/
 - https://dexie.org/
+- https://github.com/orbitdb/orbit-db
 
 # DottedDB
 - https://haslab.uminho.pt/tome/files/dotteddb_srds.pdf
