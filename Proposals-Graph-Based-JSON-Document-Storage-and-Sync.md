@@ -12,7 +12,7 @@ This is enough info for the frontend to do useful work, but for the backend, a g
 
 We could imagine that our store can by synchronized with our server by the following proposed library, `someLibrary`:
 ```javascript
-const syncStore = someLibrary.sync(store, "EXAMPLE_GLOBAL_ID");
+const syncStore = someLibrary.sync("EXAMPLE_GLOBAL_ID", store);
 ```
 Now `someLibrary` applies and relays changes with our store according to the rules of our CRDT. Any changes that get applied to our store because of external updates (some 3rd party changed something) will automatically get pushed out to listeners of the store. And, any changes made by the user will get pushed to the server because `someLibrary` will listen for all changes to our store.
 
