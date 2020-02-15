@@ -1,5 +1,3 @@
-# Proposal: Frontend-Driven Schema and Data Synchronization
-
 Feedback is appreciated.
 
 Given any store, we want to synchronize with some matching records in the database. Example store:
