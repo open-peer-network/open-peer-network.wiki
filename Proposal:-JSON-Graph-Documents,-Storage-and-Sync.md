@@ -17,7 +17,7 @@ const syncStore = someLibrary.sync("EXAMPLE_GLOBAL_ID", store);
 Now `someLibrary` applies and relays changes with our store according to the rules of our CRDT. Any changes that get applied to our store because of external updates (the server-side database received a write from some 3rd party and pushed the changes to us) will automatically get pushed out to listeners of the store. And, any changes made by the user will get pushed to the server because `someLibrary` will listen for all changes to our store.
 
 ## Data Organization Within RDF
-Within our database, I propose that we eliminate tombstones by storing the shape of our document as a metadata entry for our global ID. Any property added or deleted in our document, will force an update of this shape descriptor, and allow us to track history without keeping tombstones.
+Within our database, I propose that we obviate tombstones by storing the shape of our document as a metadata entry for our global ID. Any property added or deleted in our document, will force an update of this shape descriptor, and allow us to track history without keeping tombstones.
 
 Nested properties are stored using flattening:
 ```javascript
