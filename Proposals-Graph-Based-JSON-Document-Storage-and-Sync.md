@@ -1,6 +1,6 @@
 Feedback is appreciated.
 
-Given any store, we want to synchronize with some matching records in the database. Example store:
+Given some blob of JSON, we want to synchronize with a matching record in a database. In our frontend, we declare a "store", having an initial shape, to represent our JSON blob. Example store:
 ```javascript
 const store = new Store({
   name: "John Doe",
