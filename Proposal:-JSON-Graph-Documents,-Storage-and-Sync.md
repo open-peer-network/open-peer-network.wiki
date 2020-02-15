@@ -10,7 +10,7 @@ const store = new Store({
 ```
 This is enough info for the frontend to do useful work, but for the backend, a global ID is still needed. Once associated, we effectively have a JSON document like in MongoDB.
 
-We could imagine that our store can by synchronized with our server by the following proposed library, `someLibrary`:
+We could imagine that our store can be synchronized with our server by the following proposed library, `someLibrary`:
 ```javascript
 const syncStore = someLibrary.sync("EXAMPLE_GLOBAL_ID", store);
 ```
