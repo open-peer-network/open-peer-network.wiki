@@ -34,4 +34,4 @@ Nested properties are stored using flattening:
 ...meaning that `a` and `b` have been concatenated with a `:` separator, to give us the predicate `a:b`.
 
 ## Remaining Work
-We need to determine an acceptable format for SPO objects which reference other global ID's. On the frontend, we need to detect when the value (the object in our triple) is a global ID, and handle in a way that gives the developer sufficient control over when the reference should be walked and when it should be left ignored.
+We need to determine an acceptable format for SPO objects which reference other global ID's. On the frontend, we need to detect when the value (the object in our triple) is a global ID, and handle it in a way that gives the developer sufficient control over when the reference should be followed and when it should be left ignored.
