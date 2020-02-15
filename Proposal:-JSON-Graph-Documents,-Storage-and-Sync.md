@@ -1,6 +1,6 @@
 Feedback is appreciated.
 
-Given some blob of JSON defined by a client, we want to synchronize with a corresponding record in a remote database. In the client, we declare a "store", having an initial shape, to represent a JSON blob. Example store:
+Given some blob of JSON defined by a client, we want to synchronize with a corresponding record in a remote database. In the client, we declare a "store", having an initial shape, to represent the JSON blob. Example store:
 ```javascript
 const store = new Store({
   name: "John Doe",
