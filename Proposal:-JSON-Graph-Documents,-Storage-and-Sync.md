@@ -19,7 +19,16 @@ Now `someLibrary` applies and relays changes with our store according to the rul
 ## Data Organization Within RDF
 Within our database, I propose that we obviate tombstones by storing the shape of our document as a metadata entry for our global ID. Any property added or deleted in our document, will force an update of this shape descriptor, and allow us to track history without keeping tombstones.
 
-Nested properties are stored using flattening:
+## Remaining Work
+We need to determine an acceptable format for SPO objects which reference other global ID's. On the frontend, we need to detect when the value (the object in our triple) is a global ID, and handle it in a way that gives the developer sufficient control over when the reference should be followed and when it should be left ignored.
+
+This also relates to how we structure nested data. I see 2 approaches:
+* Flatten all nested properties to fit SPO format
+* Force all objects and arrays to be refs to standalone documents
+
+### Approach 1: Flatten Strategy
+
+Given any nested object structure...
 ```javascript
 {
   a: {
@@ -27,11 +36,52 @@ Nested properties are stored using flattening:
   }
 }
 ```
-...is stored as SPO triple...
+...we convert to SPO triple by flattening every property...
 ```
 <EXAMPLE_GLOBAL_ID> <a:b> 1
 ```
 ...meaning that `a` and `b` have been concatenated with a `:` separator, to give us the predicate `a:b`.
 
-## Remaining Work
-We need to determine an acceptable format for SPO objects which reference other global ID's. On the frontend, we need to detect when the value (the object in our triple) is a global ID, and handle it in a way that gives the developer sufficient control over when the reference should be followed and when it should be left ignored.
+This has the shortcoming that there's possible ambiguity between plain nested objects, and refs to linked documents.
+
+### Approach 2: All Nested Data Are Documents
+
+In this approach, any nested object such as...
+```javascript
+{
+  a: {
+    b: { some: "data" }
+  }
+}
+```
+...automatically generates and links a child document, like this:
+```javascript
+"<EXAMPLE_GLOBAL_ID>": {
+  a: {
+    b: "<EXAMPLE_EXTERNAL_ID>"
+  }
+}
+"<EXAMPLE_EXTERNAL_ID>": {
+  some: "data"
+}
+```
+This approach has the benefit that we know all nested data involves a graph link that needs to be followed, so we have fewer surprises for our developer to manage.
+
+#### Challenges
+Given the document...
+```javascript
+{
+  a: {
+    b: "<EXAMPLE_EXTERNAL_ID>"
+  }
+}
+```
+...assume we then write...
+```javascript
+{
+  a: {
+    b: 1
+  }
+}
+```
+What then happens to the document at `EXAMPLE_EXTERNAL_ID`? One approach would be to wait for normal garbage collection handle it.
