@@ -1,6 +1,6 @@
 Feedback is appreciated.
 
-Given some blob of JSON, we want to synchronize with a matching record in a database. In our frontend, we declare a "store", having an initial shape, to represent our JSON blob. Example store:
+Given some blob of JSON defined by a client, we want to synchronize with a corresponding record in remote (server) database. In the client, we declare a "store", having an initial shape, to represent a JSON blob. Example store:
 ```javascript
 const store = new Store({
   name: "John Doe",
@@ -8,7 +8,7 @@ const store = new Store({
   roles: ["admin", "moderator"],
 });
 ```
-This is enough info for the frontend to do useful work, but for the backend, a global ID is still needed. Once associated, we effectively have a JSON document like in MongoDB.
+This is enough info for the client to do useful work, but for the server, a global ID is still needed. Once associated, we effectively have a JSON document like in MongoDB.
 
 We could imagine that our store can be synchronized with our server by the following proposed library, `someLibrary`:
 ```javascript
