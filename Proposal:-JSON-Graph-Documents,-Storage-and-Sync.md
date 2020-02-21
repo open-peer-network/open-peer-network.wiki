@@ -150,6 +150,6 @@ Additionally, we can describe the shape of the blob body using a metadata entry:
 Shape being a comma-separated list of alphabetically-sorted property names. The sorting is important so we can use CRDT to track the addition or deletion of properties.
 
 From here, we have a straightforward process for inserting any given blob into a Merkle tree. That process would be:
-1. Get an alphabetically-sorted JSON string of the blob body
+1. Get the blob body, either as an alphabetically-sorted JSON string, or the raw ciphertext if encrypted
 1. Hash it
 1. Insert it into the Merkle tree
