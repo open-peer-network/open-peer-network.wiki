@@ -1,5 +1,5 @@
 # Architecture Objectives
-Only some features of the architecture shown are currently implemented. Specifically:
+Only some features of the architecture shown are currently implemented. Specifically, what is currently *not* implemented includes:
 * using a typed state shape to auto convert from string representations to other JS primitives
 * support for joining linked records into nested state shapes
 * having a local database to persist records across sessions
