@@ -8,3 +8,5 @@ Only some features of the architecture shown are currently implemented. Specific
 ![](https://s3-us-west-1.amazonaws.com/openpeernetwork.com/arch1.png)
 
 This illustrates how data will flow from backend to frontend and back.
+
+![](https://s3-us-west-1.amazonaws.com/openpeernetwork.com/PubSub_Components_Arch.png)
