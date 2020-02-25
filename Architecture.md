@@ -11,5 +11,5 @@ This illustrates how data will flow from backend to frontend and back.
 
 ## Component Diagram
 
-Conceptually, the pieces of the architecture all interface with each other using the pub/sub pattern.
+Each piece of the architecture interfaces with the others using a pub/sub pattern.
 ![](https://s3-us-west-1.amazonaws.com/openpeernetwork.com/pubsub_arch.png?v1)
