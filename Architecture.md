@@ -13,3 +13,7 @@ This illustrates how data will flow from backend to frontend and back.
 
 Each piece of the architecture interfaces with the others using a pub/sub pattern.
 ![](https://s3-us-west-1.amazonaws.com/openpeernetwork.com/pubsub_arch.png?v3)
+
+## Data Storage and Transformations
+
+![](https://s3-us-west-1.amazonaws.com/openpeernetwork.com/data_storage_structures.png)
